@@ -23,6 +23,11 @@ layout: hextra-home
 
 
 <div class="hx-mb-6">
+{{< callout type="warning" >}}
+**This project is archived and no longer maintained.** The solution uses <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html">Amazon Bedrock Agents</a>, which is now in Maintenance Mode. New agents can't be created in AWS accounts that haven't already used the service, so the <code>SuggestAnswerAgent</code> resource fails to provision and the stack rolls back. The sample can only be deployed in accounts that already run a Bedrock agent. See <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html">Amazon Bedrock Agents classic maintenance mode</a> for details.
+{{< /callout >}}
+</div>
+<div class="hx-mb-6">
 	{{< hextra/hero-button text="Get Started Now" link="docs/installation/" >}}
 </div>
 
